@@ -1,60 +1,63 @@
 # ShortKeys
 
-> ShortKeys is a text expansion keyboard for iPhone and iPad. Save the things you type on repeat behind short triggers and drop them into any app with a few taps.
+> ShortKeys is a keyboard for iPhone and iPad for the things you write again and again. Save a reply, a cover letter or a product description once and give it a short name, such as .decline. Type that name in any app, tap space, and the whole text is there.
 
 Available now on the App Store.
 
 Key facts:
 
 - Platform: iPhone and iPad, iOS 26.1 or later
-- Price: free with 10 ShortKeys; a one-off tip adds 5 more; the Annual plan (£7.99 a year) unlocks unlimited ShortKeys
-- Privacy: data stays on the device and in the user's own iCloud; the developer collects no data
+- Price: free with 10 ShortKeys; a one-off tip (£1.99 or £3.99) adds 5 more, for 15 in all; the Annual plan (£7.99 a year) unlocks unlimited ShortKeys and the favourites bar. Every typing feature is free
+- Privacy: ShortKeys are stored on the device and, with sync on, in the user's own iCloud account. The keyboard never uses the network, and the developer collects no data
+- Full Access: optional. It adds haptic feedback and lets the app show, delete and back up the words the keyboard has learned
 - Developer: Mat Benfield (thechelsuk), made in the UK
 
 ## Links
 
-- [ShortKeys website](https://shortkeys.thechels.uk/): the official marketing site
+- [ShortKeys website](https://shortkeys.thechels.uk/): the official site
 - [App Store](https://apps.apple.com/gb/app/shortkeys-text-expansion/id6755919256?pt=127889770&ct=marketing&mt=8): download the app
 - [Privacy policy](https://thechels.uk/app/privacy): what the app does and does not collect
+- [Licences](https://shortkeys.thechels.uk/licences): the licence for the keyboard's word lists
 - [Project page](https://thechels.uk/projects/shortkeys): background from the developer
 
 ## Features
 
-- Custom keyboard that expands snippets in any app
-- Multi-line snippets for emails, addresses, replies and code
-- iCloud sync across iPhone and iPad
-- Tags, search and a one-tap favourites bar
-- Deep links and Apple Shortcuts support
+- A keyboard that replaces the iPhone keyboard, laid out and sized like Apple's, and expands ShortKeys in any app
+- ShortKeys can be one line or a whole email, with greetings, paragraphs and a signature; line breaks are kept
+- The bar shows a ShortKey as soon as its name matches, and one delete undoes an expansion
+- Spelling corrections when you tap space, which one delete undoes
+- Suggestions as you type, learning the names and terms you use, on the device
+- British or US English
+- About 50,000 words built in; an optional Full Word List adds about 150,000, in one download of about 1 MB
+- Long-press for accents, double-tap shift for caps lock, drag along the space bar to move the cursor
+- Tags, search, iCloud sync, and a favourites bar of three ShortKeys with a subscription
+- Apple Shortcuts, deep links, and JSON backup
 
 ## FAQ
 
-### What is a text expander?
-
-A text expander lets you type a short trigger, like addr, that instantly expands into longer text, like your full postal address, so you stop typing the same things over and over.
-
 ### Does ShortKeys work in every app?
 
-Yes. ShortKeys is a custom iOS keyboard, so your snippets are available in any app where you can type.
+Almost. ShortKeys is a keyboard, so it works anywhere you can type. The exceptions are password fields and the few apps, often banking apps, that turn other keyboards off. iOS switches to its own keyboard there.
+
+### Do I need to give it Full Access?
+
+No. Everything works without it. Full Access adds haptic feedback and lets the app show and back up the words the keyboard has learned.
 
 ### How much does ShortKeys cost?
 
-It's free to download with 10 ShortKeys included. A one-off tip adds 5 more, and the Annual plan at £7.99 a year unlocks unlimited ShortKeys and the one-tap favourites bar.
+It's free with 10 ShortKeys. A Small Coffee (£1.99) or Medium Coffee (£3.99) tip adds 5 ShortKeys, for 15 in all. The Annual plan at £7.99 a year unlocks unlimited ShortKeys and the favourites bar.
 
-### Is my data private?
+### Can I use it with Shortcuts?
 
-Yes. Everything stays on your device and in your own iCloud account. The developer collects no data from the app.
+Yes. ShortKeys supports Apple Shortcuts and deep links, and you can back up your library as a JSON file.
 
-### Which devices are supported?
+### Which devices does it run on?
 
-iPhone and iPad running iOS 26.1 or later.
+iPhone and iPad with iOS 26.1 or later.
 
 ### Found a bug or have an idea?
 
-Tell me on GitHub: [raise an issue](https://github.com/thechelsuk/uk.thechels.shortkeys/issues/new/choose) and choose the form for a bug, a feature request, a question or general feedback. You'll need a free GitHub account.
-
-### Can I just email you?
-
-Yes. Email feedback@thechels.uk with ShortKeys in the subject.
+Email feedback@thechels.uk with ShortKeys in the subject, or [raise an issue on GitHub](https://github.com/thechelsuk/uk.thechels.shortkeys/issues/new/choose).
 
 ## Optional
 

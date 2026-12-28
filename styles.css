@@ -317,6 +317,8 @@ details p { margin: 0 0 20px; color: var(--muted); font-size: 17px; }
 .footer p { margin: 0; }
 .footer a { color: rgba(251, 250, 247, 0.85); }
 .footer-links { display: flex; gap: 20px; }
+.listing { grid-column: 1 / -1; margin-top: 10px !important; }
+.listing img { display: block; }
 .credit { grid-column: 1 / -1; font-size: 12.5px; margin-top: 10px !important; }
 
 /* Real captures of the keyboard */

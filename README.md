@@ -24,7 +24,7 @@ message, your most-used words stay close by.
 - **Works across your apps** — a system keyboard that drops your text into every app you use.
 - **Favourites, one tap away** — star up to three favourites for a one-tap bar above the keyboard.
 - **Stay organised** — tags, pinned collections, and search to find any snippet fast.
-- **iCloud sync** — your ShortKeys and keyboard preferences sync across your devices.
+- **iCloud sync** — your ShortKeys and tags sync across your devices.
 - **Keyboard that feels at home** — haptics, keyboard sounds, auto-capitalisation, and a double-space period.
 - **One-backspace undo** — undo an expansion and get back exactly what you typed.
 - **Automation** — trigger ShortKeys with deep links and Apple Shortcuts.

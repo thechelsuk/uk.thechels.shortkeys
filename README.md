@@ -43,7 +43,7 @@ message, your most-used words stay close by.
 Your snippets are yours. Full stop. ShortKeys stores your data on your device
 and in your own iCloud account. The developer does not collect any data from the app.
 
-Read the full [privacy policy](https://thechels.uk/app/privacy).
+Read the full [privacy policy](https://privacy.thechels.uk/).
 
 ## FAQ
 
@@ -67,7 +67,7 @@ iPhone and iPad running iOS 26.1 or later.
 
 - Website: https://shortkeys.thechels.uk/
 - App Store: https://apps.apple.com/gb/app/shortkeys-text-expansion/id6755919256
-- Privacy policy: https://thechels.uk/app/privacy
+- Privacy policy: https://privacy.thechels.uk/
 
 ---
 

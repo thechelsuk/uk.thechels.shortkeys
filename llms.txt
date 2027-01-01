@@ -16,7 +16,7 @@ Key facts:
 
 - [ShortKeys website](https://shortkeys.thechels.uk/): the official site
 - [App Store](https://apps.apple.com/gb/app/shortkeys-text-expansion/id6755919256?pt=127889770&ct=marketing&mt=8): download the app
-- [Privacy policy](https://thechels.uk/app/privacy): what the app does and does not collect
+- [Privacy policy](https://privacy.thechels.uk/): what the app does and does not collect
 - [Licences](https://shortkeys.thechels.uk/licences): the licence for the keyboard's word lists
 - [Project page](https://thechels.uk/projects/shortkeys): background from the developer
 
